@@ -83,7 +83,7 @@ EOT
         alltrue([for item in v.record : (contains(["issue", "issuewild", "iodef", "contactemail"], item.tag))])
       )
     ])
-    error_message = "must be one of: issue, issuewild, iodef, contactemail"
+    error_message = "must be one of: \"issue\", \"issuewild\", \"iodef\", \"contactemail\""
   }
   validation {
     condition = alltrue([
